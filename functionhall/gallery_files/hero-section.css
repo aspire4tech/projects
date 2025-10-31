@@ -1,0 +1,29 @@
+.about-hero-section{
+    padding: 170px 5vw;
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.4)), url(https://picsum.photos/1920/1080?random=19);
+    background-size: cover;
+    background-position: center center;
+}
+
+.about-hero-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.about-hero-content h1{
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: var(--light-text-color);
+    line-height: 1.2;
+}
+
+.about-hero-content p{
+    font-size: 1.4rem;
+    font-weight: 200;
+    color: var(--light-text-color);
+    line-height: 1.2;
+}

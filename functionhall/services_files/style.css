@@ -1,0 +1,117 @@
+:root{
+    --primary-bg-color: #F4FFF8;
+    --secondary-bg-color: #8BAAAD;
+    --dark-bg-color: #1C3738;
+    --light-bg-color: #4D4847;
+    --text-color: #000F08;
+    --light-text-color: #f1f1f1;
+
+    --main-color: #A20021;
+
+    --section-heading-font-size: 2.5rem;
+
+    --white-color: #fff;
+    --primary-button: #e08419;
+    --primary-button-hover: #d4a011;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+    background-color: var(--primary-bg-color);
+    font-size: 16px;
+}
+
+section{
+    position: relative;
+}
+
+.second-bg{
+    background-color: var(--secondary-bg-color);
+}
+
+.padding{
+    padding: 50px 30px;
+}
+
+.container{
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+/* Default Tags */
+a{
+    text-decoration: none;
+    color: var(--text-color)
+}
+
+li{
+    list-style-type: none;
+}
+
+/* Default Section Heading */
+.heading-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    position: relative;
+    text-align: center;
+    font-size: var(--section-heading-font-size);
+    line-height: 1.2;
+}
+
+.heading::after{
+    content: "";
+    position: absolute;
+    left: -4px;
+    bottom: -4px;
+    width: calc(100% + 8px);
+    background-color: var(--main-color);
+    height: 3px;
+    border-radius: 50px;
+    animation: scale-up 1s ease infinite alternate;
+}
+
+@keyframes scale-up {
+    from{ transform: scaleX(0); }
+    to{ transform: scaleX(1); }
+}
+
+/* Button Styles */
+.button{
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    color: var(--white-color);
+    width: fit-content;
+    border-radius: 5px;
+}
+
+.primary-button{
+    background-color: var(--primary-button);
+    transition: all 0.3s ease;
+}
+
+.primary-button:hover{
+    background-color: var(--primary-button-hover);
+}
+
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    :root{
+        --section-heading-font-size: 2rem;
+    }
+}

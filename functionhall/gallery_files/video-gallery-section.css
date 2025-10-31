@@ -1,0 +1,12 @@
+.video-gallery-grid{
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.video-gallery-grid iframe{
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 5px;
+}

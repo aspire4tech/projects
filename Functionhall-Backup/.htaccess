@@ -1,0 +1,9 @@
+RewriteEngine on
+
+# If the file or directory doesn't exist, rewrite
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# Optional: still support .php removal for other pages
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php [L]

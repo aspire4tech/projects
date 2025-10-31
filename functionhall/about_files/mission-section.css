@@ -1,0 +1,28 @@
+/* Mission Section */
+.mission-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.mission-card,
+.vision-card{
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    background-color: var(--primary-bg-color);
+    border-radius: 8px;
+}
+
+.card-icon,
+.card-icon{
+    width: 70px;
+    margin: 0 auto;
+    height: 70px;
+}
+
+.card-icon svg{
+    width: 100%;
+    height: 100%;
+}

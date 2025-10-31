@@ -1,0 +1,16 @@
+body {
+  background-color: #f8f9fa;
+  margin: auto auto;
+  width: 500px;
+  height: 400px;
+}
+.fc-daygrid-day {
+  cursor: pointer;
+}
+.booking-info {
+  font-size: 0.85rem;
+  line-height: 1.2;
+}
+.fc {
+  max-width: 100%;
+}
